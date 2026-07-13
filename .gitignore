@@ -1,0 +1,60 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependency directories
+node_modules/
+jspm_packages/
+.pnp
+.pnp.js
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Logs
+*.log
+backend/logs/
+backend/static/mock_alerts*.log
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Build and distribution
+build/
+dist/
+out/
+coverage/
+
+# Large files & Model weights
+*.pt
+*.pth
+*.onnx
+yolo11s.pt
+backend/weights/*.pt
+
+# Incident attachments (screenshots and recordings)
+backend/static/screenshots/*.jpg
+backend/static/recordings/*.mp4
